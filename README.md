@@ -58,6 +58,7 @@ Download the NLTK stopwords and vader_lexicon resources before running the analy
 - Master_Thesis_Manjeet.ipynb – Python code and analysis
 - requirements.txt – Software dependencies
 - figure_1.png to figure_7.png – Analysis visualisations
+- Statistical_Results.csv-Statistical test results,effect sizes and adjusted p-values
 
 ## Research Limitations
 
